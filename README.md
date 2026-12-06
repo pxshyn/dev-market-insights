@@ -18,12 +18,37 @@ report the findings, across 4 phases.
 
 ## Project Phases
 
-| Phase                 | What I do | Folder |
-| --------------------- | --------- | ------ |
-| 1. Data Wrangling     | Clean duplicates, missing values, and text labels.<br>Encode and engineer features. | [`Phase 1/`](Phase%201/) |
-| 2. EDA                | Explore the cleaned data.<br>Answer all 5 research questions with charts and stats. | [`Phase 2/`](Phase%202/) |
-| 3. Modeling           | Build a Simple and a Multiple Linear Regression<br>to predict pay. | [`Phase 3/`](Phase%203/) |
-| 4. Power BI Dashboard | Bring the findings together<br>in an interactive 4-page dashboard. | [`Phase 4/`](Phase%204/) |
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="25%">Phase</th>
+      <th width="2000">What I do</th>
+      <th width="15%">Folder</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1. Data Wrangling</td>
+      <td>Clean duplicates, missing values, and text labels.<br>Encode and engineer features.</td>
+      <td><a href="Phase%201/"><code>Phase&nbsp;1/</code></a></td>
+    </tr>
+    <tr>
+      <td>2. EDA</td>
+      <td>Explore the cleaned data.<br>Answer all 5 research questions with charts and stats.</td>
+      <td><a href="Phase%202/"><code>Phase&nbsp;2/</code></a></td>
+    </tr>
+    <tr>
+      <td>3. Modeling</td>
+      <td>Build a Simple and a Multiple Linear Regression<br>to predict pay.</td>
+      <td><a href="Phase%203/"><code>Phase&nbsp;3/</code></a></td>
+    </tr>
+    <tr>
+      <td>4. Power BI Dashboard</td>
+      <td>Bring the findings together<br>in an interactive 4-page dashboard.</td>
+      <td><a href="Phase%204/"><code>Phase&nbsp;4/</code></a></td>
+    </tr>
+  </tbody>
+</table>
 
 Each phase folder has its own README with the full details and results. Phases 1-3 also
 have a notebook. Phase 4 has a `.pbix` file instead, because I built it in Power BI.
