@@ -18,12 +18,12 @@ report the findings, across 4 phases.
 
 ## Project Phases
 
-| Phase                 | What I do                                                                        | Folder                   |
-| --------------------- | -------------------------------------------------------------------------------- | ------------------------ |
-| 1. Data Wrangling     | Clean duplicates, missing values, and text labels. Encode and engineer features. | [`Phase 1/`](Phase%201/) |
-| 2. EDA                | Explore the cleaned data. Answer all 5 research questions with charts and stats. | [`Phase 2/`](Phase%202/) |
-| 3. Modeling           | Build a Simple and a Multiple Linear Regression to predict pay.                  | [`Phase 3/`](Phase%203/) |
-| 4. Power BI Dashboard | Bring the findings together in an interactive 4-page dashboard.                  | [`Phase 4/`](Phase%204/) |
+| Phase                 | What I do | Folder |
+| --------------------- | --------- | ------ |
+| 1. Data Wrangling     | Clean duplicates, missing values, and text labels.<br>Encode and engineer features. | [`Phase 1/`](Phase%201/) |
+| 2. EDA                | Explore the cleaned data.<br>Answer all 5 research questions with charts and stats. | [`Phase 2/`](Phase%202/) |
+| 3. Modeling           | Build a Simple and a Multiple Linear Regression<br>to predict pay. | [`Phase 3/`](Phase%203/) |
+| 4. Power BI Dashboard | Bring the findings together<br>in an interactive 4-page dashboard. | [`Phase 4/`](Phase%204/) |
 
 Each phase folder has its own README with the full details and results. Phases 1-3 also
 have a notebook. Phase 4 has a `.pbix` file instead, because I built it in Power BI.
