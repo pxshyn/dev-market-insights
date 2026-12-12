@@ -20,8 +20,6 @@ report the findings, across 4 phases.
 |                          **[3. Tech Trends](Phase%204/#3-tech-trends)**                          |                            **[4. Job Satisfaction](Phase%204/#4-job-satisfaction)**                             |
 | [![Tech Trends](Phase%204/images/page3_tech_trends.png)](Phase%204/images/page3_tech_trends.png) | [![Job Satisfaction](Phase%204/images/page4_job_satisfaction.png)](Phase%204/images/page4_job_satisfaction.png) |
 
-> Open [`Phase 4/dev_market_dashboard.pbix`](Phase%204/dev_market_dashboard.pbix) in Power BI Desktop for full interactivity, or see [`Phase 4/`](Phase%204/) for full-size screenshots and data model notes.
-
 ## Research Questions
 
 1. **Data quality:** Who took the survey? How reliable is the pay data (about 64% missing)?
