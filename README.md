@@ -6,7 +6,21 @@ report the findings, across 4 phases.
 
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](https://numpy.org/) [![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/) [![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C)](https://matplotlib.org/) [![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0)](https://seaborn.pydata.org/) [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/) [![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)](https://jupyter.org/) [![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 
-**Live dashboard:** [View on Power BI](https://app.powerbi.com/groups/me/reports/e378ce91-9ee0-4d3c-9c20-b2764bd2778f?ctid=a74aa7fa-f7f9-4020-a84a-057abbba6e9b&pbi_source=linkShare)
+[**Power BI report (.pbix)**](Phase%204/dev_market_dashboard.pbix) · [Phase 1: Wrangling](Phase%201/) · [Phase 2: EDA](Phase%202/) · [Phase 3: Modeling](Phase%203/) · [Phase 4: Dashboard](Phase%204/)
+
+## Key Findings & Dashboard Preview
+
+- **Pay & outliers:** 23,435 of 65,437 unique respondents reported pay. Filtering 1,723 outliers with IQR on the log scale (skewness ~53) shifts median annual pay from **$65,000** to **$70,000** (**$80K** remote vs. **$51K** in-person on the filtered dashboard sample).
+- **Salary drivers:** Adding country, education, employment, and remote work to experience in a Multiple Linear Regression raises held-out test **R² from 0.169 to 0.537** on log annual pay (_n_ = 15,011).
+- **Tech & satisfaction:** **Rust** leads the want-vs-have adoption gap (**+18.3 pp**), while pay alone has a weak linear link with job satisfaction (**r = 0.08**).
+
+|                        [1. Survey Overview](Phase%204/#1-survey-overview)                        |                                  [2. Compensation](Phase%204/#2-compensation)                                   |
+| :----------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------: |
+|  [![Survey Overview](Phase%204/images/page1_overview.png)](Phase%204/images/page1_overview.png)  |       [![Compensation](Phase%204/images/page2_compensation.png)](Phase%204/images/page2_compensation.png)       |
+|                          **[3. Tech Trends](Phase%204/#3-tech-trends)**                          |                            **[4. Job Satisfaction](Phase%204/#4-job-satisfaction)**                             |
+| [![Tech Trends](Phase%204/images/page3_tech_trends.png)](Phase%204/images/page3_tech_trends.png) | [![Job Satisfaction](Phase%204/images/page4_job_satisfaction.png)](Phase%204/images/page4_job_satisfaction.png) |
+
+> Open [`Phase 4/dev_market_dashboard.pbix`](Phase%204/dev_market_dashboard.pbix) in Power BI Desktop for full interactivity, or see [`Phase 4/`](Phase%204/) for full-size screenshots and data model notes.
 
 ## Research Questions
 
@@ -64,5 +78,6 @@ Place it at `data/survey_data_duplicates.csv` before running Phase 1.
 
 Each phase's README has its own setup steps. In general: run Phase 1 first, then Phase 2,
 then Phase 3, in that order. Each phase reads the file(s) the one before it saved. Phase 4
-is a Power BI file, so there is nothing to run: open it in Power BI Desktop, or use the
-live dashboard link above.
+is a Power BI file ([`Phase 4/dev_market_dashboard.pbix`](Phase%204/dev_market_dashboard.pbix))
+with the data already stored inside, so there is nothing to run — open it directly in
+Power BI Desktop.

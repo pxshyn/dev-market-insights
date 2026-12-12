@@ -6,7 +6,7 @@ I bring the findings from Phases 1-3 together in one interactive Power BI dashbo
 has 4 pages, a side navigation bar, and 3 slicers (Country, Experience Level, Work
 Arrangement) that stay in sync across every page.
 
-**Live dashboard:** [View on Power BI](https://app.powerbi.com/groups/me/reports/e378ce91-9ee0-4d3c-9c20-b2764bd2778f?ctid=a74aa7fa-f7f9-4020-a84a-057abbba6e9b&pbi_source=linkShare)
+**Power BI file:** [Download `dev_market_dashboard.pbix`](dev_market_dashboard.pbix) 
 
 ## Dashboard
 
