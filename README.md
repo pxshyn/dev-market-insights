@@ -4,7 +4,7 @@ I built this project to find what drives developer pay and job satisfaction, usi
 Stack Overflow Developer Survey. I clean the data, explore it, build a simple model, and
 report the findings, across 4 phases.
 
-[![Python](assets/badges/python.svg)](https://www.python.org/) [![NumPy](assets/badges/numpy.svg)](https://numpy.org/) [![pandas](assets/badges/pandas.svg)](https://pandas.pydata.org/) [![Matplotlib](assets/badges/matplotlib.svg)](https://matplotlib.org/) [![Seaborn](assets/badges/seaborn.svg)](https://seaborn.pydata.org/) [![scikit-learn](assets/badges/scikit-learn.svg)](https://scikit-learn.org/) [![Jupyter](assets/badges/jupyter.svg)](https://jupyter.org/) [![Power BI](assets/badges/powerbi.svg)](https://powerbi.microsoft.com/)
+[![Python](assets/python.svg)](https://www.python.org/) [![NumPy](assets/numpy.svg)](https://numpy.org/) [![pandas](assets/pandas.svg)](https://pandas.pydata.org/) [![Matplotlib](assets/matplotlib.svg)](https://matplotlib.org/) [![Seaborn](assets/seaborn.svg)](https://seaborn.pydata.org/) [![scikit-learn](assets/scikit-learn.svg)](https://scikit-learn.org/) [![Jupyter](assets/jupyter.svg)](https://jupyter.org/) [![Power BI](assets/powerbi.svg)](https://powerbi.microsoft.com/)
 
 [**Power BI report (.pbix)**](Phase%204/dev_market_dashboard.pbix) · [Phase 1: Wrangling](Phase%201/) · [Phase 2: EDA](Phase%202/) · [Phase 3: Modeling](Phase%203/) · [Phase 4: Dashboard](Phase%204/)
 
